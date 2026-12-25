@@ -1380,3 +1380,30 @@ main > section:nth-child(4) {
     text-align: center;
   }
 }
+
+/* Фікс мобільної версії (прибирає горизонтальний скрол і ховає меню) */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    transform: translateX(100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+  }
+
+  .main-nav.open,
+  .main-nav.active {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
