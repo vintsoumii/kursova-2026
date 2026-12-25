@@ -558,7 +558,7 @@ main > section:nth-child(4) {
   padding: 56px 0 72px;
   background:
     linear-gradient(180deg, rgba(20, 20, 22, 0.45) 0%, rgba(20, 20, 22, 0.72) 100%),
-    url('../../noira_img/lookbook/main-collections.svg') center / cover no-repeat;
+    url('main-collections.svg') center / cover no-repeat;
   color: #f5f5f5;
   box-shadow: 0 22px 44px rgba(0, 0, 0, 0.28);
 }
