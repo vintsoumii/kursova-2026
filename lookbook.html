@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOOKBOOK — NOIRA Moonlight Mystery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Swiper.js та AOS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span class="logo-text" style="display: none;">NOIRA</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="lookbook.html" class="nav-link active">LOOKBOOK</a></li>
+          <li><a href="index.html#bestsellers" class="nav-link">COLLECTIONS</a></li>
+          <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+          <li><a href="index.html#about" class="nav-link">ABOUT</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <button class="theme-toggle" id="themeToggle" aria-label="Змінити тему">
+          <span class="theme-label" id="themeLabel">MIST</span>
+        </button>
+        <button class="icon-btn" id="searchBtn" aria-label="Пошук">
+          <img src="../../noira_img/logo/icon-search.svg" alt="Search" class="theme-invert">
+        </button>
+        <button class="icon-btn" id="cartBtn" aria-label="Кошик">
+          <img src="../../noira_img/logo/icon-cart.svg" alt="Cart" class="theme-invert">
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn" id="profileBtn" aria-label="Профіль">
+          <img src="../../noira_img/logo/icon-profile.svg" alt="Profile" class="theme-invert">
+        </button>
+        <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <input type="text" id="searchInput" placeholder="Пошук у колекції Moonlight Mystery (shoes, bag, dress, corset)...">
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <section class="lookbook-hero">
+      <div class="lookbook-container">
+        <div class="lookbook-header-text" data-aos="fade-up">
+          <h1>Moonlight Mystery collection</h1>
+          <p>New arrivals</p>
+        </div>
+
+        <div class="lookbook-items-grid">
+          <article class="lookbook-item-card product-card" data-category="shoes" data-name="High-heeled shoes" data-price="215" data-aos="fade-up" data-aos-delay="0">
+            <div class="lookbook-item-img">
+              <img src="../../noira_img/lookbook/item-shoes.svg" alt="High-heeled shoes">
+            </div>
+            <div class="lookbook-item-meta">
+              <span class="item-title">high-heeled shoes</span>
+              <span class="item-price">215$</span>
+            </div>
+          </article>
+
+          <article class="lookbook-item-card product-card" data-category="bags" data-name="Vintage leather bag" data-price="135" data-aos="fade-up" data-aos-delay="80">
+            <div class="lookbook-item-img">
+              <img src="../../noira_img/lookbook/item-bag.svg" alt="Vintage leather bag">
+            </div>
+            <div class="lookbook-item-meta">
+              <span class="item-title">vintage leather bag</span>
+              <span class="item-price">135$</span>
+            </div>
+          </article>
+
+          <article class="lookbook-item-card product-card" data-category="dress" data-name="Black leather dress" data-price="249" data-aos="fade-up" data-aos-delay="160">
+            <div class="lookbook-item-img">
+              <img src="../../noira_img/lookbook/item-dress.svg" alt="Black leather dress">
+            </div>
+            <div class="lookbook-item-meta">
+              <span class="item-title">black leather dress</span>
+              <span class="item-price">249$</span>
+            </div>
+          </article>
+
+          <article class="lookbook-item-card product-card" data-category="corset" data-name="Button-up corset" data-price="149" data-aos="fade-up" data-aos-delay="240">
+            <div class="lookbook-item-img">
+              <img src="../../noira_img/lookbook/item-corset.svg" alt="Button-up corset">
+            </div>
+            <div class="lookbook-item-meta">
+              <span class="item-title">button-up corset</span>
+              <span class="item-price">149$</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="models-section">
+      <div class="lookbook-container">
+        <h2 class="models-title" data-aos="fade-up">View on a model</h2>
+
+        <!-- Слайдер Swiper.js -->
+        <div class="swiper models-swiper" id="modelsSwiper" data-aos="fade-up" data-aos-delay="100">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="model-card" data-look="Look 01 — Structured Mini & Tall Boots" data-total="364">
+                <img src="../../noira_img/lookbook/model-1.png" alt="Model Look 1">
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="model-card" data-look="Look 02 — Sleek Noir Maxi Silhouette" data-total="384">
+                <img src="../../noira_img/lookbook/model-2.png" alt="Model Look 2">
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="model-card" data-look="Look 03 — Cut-Out Bodysuit & Vintage Bag" data-total="350">
+                <img src="../../noira_img/lookbook/model-3.png" alt="Model Look 3">
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="model-card" data-look="Look 04 — Cropped Leather & Washed Denim" data-total="395">
+                <img src="../../noira_img/lookbook/model-4.png" alt="Model Look 4">
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="model-card" data-look="Look 05 — Asymmetric Dress & Faux Fur Clutch" data-total="410">
+                <img src="../../noira_img/lookbook/model-5.png" alt="Model Look 5">
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-button-prev" aria-label="Попередній образ"></div>
+          <div class="swiper-button-next" aria-label="Наступний образ"></div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <div class="models-action" data-aos="fade-up">
+          <p class="selected-look-caption" id="selectedLookCaption">Наведіть або гортайте образи, щоб розглянути деталі</p>
+          <button class="btn-dark" id="getThisLookBtn">Get this look</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-shadow-top"></div>
+    <div class="footer-content" data-aos="fade-up">
+      <div class="footer-logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span class="footer-logo-text" style="display: none;">NOIRA</span>
+      </div>
+      <div class="footer-info">
+        <p><a href="tel:+380443340573">+38 (044) 334-05-73</a></p>
+        <p>вул. Велика Васильківська, 100, Київ, 03150, Україна</p>
+        <p><a href="mailto:noira@noira.ua">noira@noira.ua</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Кошик покупок">
+    <div class="cart-drawer-header">
+      <h3>ВАШ КОШИК</h3>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Закрити кошик">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Разом:</span>
+        <span id="cartTotalPrice">$0</span>
+      </div>
+      <button class="btn-dark cart-checkout-btn" id="checkoutBtn">Оформити замовлення</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Swiper.js та AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
