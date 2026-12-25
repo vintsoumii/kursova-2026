@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "NOIRA",
+  "address": "вул. Велика Васильківська, 100, Київ, 03150, Україна",
+  "telephone": "+380443340573"
+}
+</script>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIRA — Contemporary Urban Clothing</title>
+
+  <!-- Open Graph (прев'ю для соцмереж і месенджерів) -->
+  <meta property="og:title" content="NOIRA — Contemporary Urban Clothing">
+  <meta property="og:description" content="Minimalist urban clothing, Moonlight Mystery collection, lookbook and showroom in Kyiv.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noira.ua/">
+  <meta property="og:image" content="https://noira.ua/noira_img/lookbook/main-collections.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span class="logo-text" style="display: none;">NOIRA</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="lookbook.html" class="nav-link">LOOKBOOK</a></li>
+          <li><a href="#bestsellers" class="nav-link">COLLECTIONS</a></li>
+          <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+          <li><a href="#about" class="nav-link">ABOUT</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <button class="theme-toggle" id="themeToggle" aria-label="Змінити тему" title="Morning Mist / Dark">
+          <span class="theme-label" id="themeLabel">MIST</span>
+        </button>
+        <button class="icon-btn" id="searchBtn" aria-label="Пошук">
+          <img src="../../noira_img/logo/icon-search.svg" alt="Search" class="theme-invert">
+        </button>
+        <button class="icon-btn" id="cartBtn" aria-label="Кошик">
+          <img src="../../noira_img/logo/icon-cart.svg" alt="Cart" class="theme-invert">
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn" id="profileBtn" aria-label="Профіль">
+          <img src="../../noira_img/logo/icon-profile.svg" alt="Profile" class="theme-invert">
+        </button>
+        <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <input type="text" id="searchInput" placeholder="Пошук по колекції NOIRA (shirts, bags, jackets, shoes)...">
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <section class="hero" id="hero">
+      <img src="../../noira_img/img/main-logo.png" alt="NOIRA Main Banner" class="hero-main-img">
+      <img src="../../noira_img/logo/glas-noira.svg" alt="" class="hero-glass">
+    </section>
+
+    <div class="hero-shadow-down"></div>
+
+    <section class="about" id="about">
+      <div class="about-full-container">
+        <div class="about-left" data-aos="fade-right">
+          <div class="about-title-row">
+            <h2 class="section-title">ABOUT US</h2>
+            <div class="lottie-accent" id="lottieAccent" aria-hidden="true"></div>
+          </div>
+          <div class="about-text">
+            <p>
+              NOIRA is a reflection of contemporary urban culture, where minimalism meets attitude.
+              Our collections are thoughtfully crafted for individuals who appreciate understated elegance, comfort, and unique design.
+            </p>
+            <p>
+              Every piece is created to seamlessly fit into your dynamic lifestyle while making a statement.
+            </p>
+          </div>
+        </div>
+        <div class="about-right" data-aos="fade-left" data-aos-delay="120">
+          <div class="about-img-wrapper">
+            <img src="../../noira_img/img/about-us.png" alt="About NOIRA">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-bar">
+      <div class="marquee-track">
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+        <span>take a look at our new collection &nbsp;-&nbsp;</span>
+      </div>
+    </div>
+
+    <section class="bestsellers" id="bestsellers">
+      <div class="bestsellers-container">
+        <h2 class="section-title center" data-aos="fade-up">BESTSELLERS</h2>
+        <div class="products-grid">
+          <article class="product-card" data-category="shirts" data-name="NOIRA Classic Shirt" data-price="110" data-aos="fade-up" data-aos-delay="0">
+            <div class="product-img-box">
+              <img src="../../noira_img/img/shirts.png" alt="Shirts">
+            </div>
+            <span class="product-link">shirts &rarr;</span>
+          </article>
+
+          <article class="product-card" data-category="bags" data-name="Vintage Leather Bag" data-price="135" data-aos="fade-up" data-aos-delay="80">
+            <div class="product-img-box">
+              <img src="../../noira_img/img/bags.png" alt="Bags">
+            </div>
+            <span class="product-link">bags &rarr;</span>
+          </article>
+
+          <article class="product-card" data-category="jackets" data-name="Structured Urban Jacket" data-price="240" data-aos="fade-up" data-aos-delay="160">
+            <div class="product-img-box">
+              <img src="../../noira_img/img/jackets.png" alt="Jackets">
+            </div>
+            <span class="product-link">jackets &rarr;</span>
+          </article>
+
+          <article class="product-card" data-category="shoes" data-name="High-Heeled Shoes" data-price="215" data-aos="fade-up" data-aos-delay="240">
+            <div class="product-img-box">
+              <img src="../../noira_img/img/shoes.png" alt="Shoes">
+            </div>
+            <span class="product-link">shoes &rarr;</span>
+          </article>
+        </div>
+
+        <div class="btn-wrapper" data-aos="fade-up">
+          <a href="lookbook.html" class="btn-dark" id="viewAllBtn">view all</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-shadow-top"></div>
+    <div class="footer-content" data-aos="fade-up">
+      <div class="footer-logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span class="footer-logo-text" style="display: none;">NOIRA</span>
+      </div>
+      <div class="footer-info">
+        <p><a href="tel:+380443340573">+38 (044) 334-05-73</a></p>
+        <p>вул. Велика Васильківська, 100, Київ, 03150, Україна</p>
+        <p><a href="mailto:noira@noira.ua">noira@noira.ua</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Кошик покупок">
+    <div class="cart-drawer-header">
+      <h3>ВАШ КОШИК</h3>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Закрити кошик">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Разом:</span>
+        <span id="cartTotalPrice">$0</span>
+      </div>
+      <button class="btn-dark cart-checkout-btn" id="checkoutBtn">Оформити замовлення</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- AOS та Lottie -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>

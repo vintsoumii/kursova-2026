@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT — NOIRA Showroom Kyiv</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span class="logo-text" style="display: none;">NOIRA</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <ul>
+          <li><a href="lookbook.html" class="nav-link">LOOKBOOK</a></li>
+          <li><a href="index.html#bestsellers" class="nav-link">COLLECTIONS</a></li>
+          <li><a href="contact.html" class="nav-link active">CONTACT</a></li>
+          <li><a href="index.html#about" class="nav-link">ABOUT</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <button class="theme-toggle" id="themeToggle" aria-label="Змінити тему">
+          <span class="theme-label" id="themeLabel">MIST</span>
+        </button>
+        <button class="icon-btn" id="searchBtn" aria-label="Пошук">
+          <img src="../../noira_img/logo/icon-search.svg" alt="Search" class="theme-invert">
+        </button>
+        <button class="icon-btn" id="cartBtn" aria-label="Кошик">
+          <img src="../../noira_img/logo/icon-cart.svg" alt="Cart" class="theme-invert">
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn" id="profileBtn" aria-label="Профіль">
+          <img src="../../noira_img/logo/icon-profile.svg" alt="Profile" class="theme-invert">
+        </button>
+        <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <input type="text" id="searchInput" placeholder="Пошук по колекції NOIRA...">
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main class="contact-page">
+    <section class="map-section">
+      <div class="map-top-shadow"></div>
+      <div class="map-container" data-aos="fade-up">
+        <iframe
+          title="NOIRA Showroom — вул. Велика Васильківська, 100, Київ"
+          src="https://maps.google.com/maps?q=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0%20%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0,%20100,%20%D0%9A%D0%B8%D1%97%D0%B2&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="460"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <div class="map-address-caption" data-aos="fade-up" data-aos-delay="80">
+        <p>вулиця Велика Васильківська, 100<br>Київ, 03150</p>
+        <a href="https://maps.google.com/?q=вулиця+Велика+Васильківська,+100,+Київ" target="_blank" rel="noopener noreferrer" class="route-link">
+          Відкрити маршрут у Google Maps &rarr;
+        </a>
+      </div>
+    </section>
+
+    <section class="contact-details-section">
+      <div class="contact-grid">
+        <div class="contact-col" data-aos="fade-up" data-aos-delay="0">
+          <h3>Адреса:</h3>
+          <p>вулиця Велика Васильківська, 100</p>
+        </div>
+
+        <div class="contact-col" data-aos="fade-up" data-aos-delay="80">
+          <h3>Ел. пошта:</h3>
+          <p><a href="mailto:noira@noira.ua">noira@noira.ua</a></p>
+        </div>
+
+        <div class="contact-col" data-aos="fade-up" data-aos-delay="160">
+          <h3>Телефон:</h3>
+          <p><a href="tel:+380443340573">+38 (044) 334-05-73</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-shadow-top"></div>
+    <div class="footer-content" data-aos="fade-up">
+      <div class="footer-logo">
+        <img src="../../noira_img/logo/logo.svg" alt="NOIRA" class="theme-invert"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <span class="footer-logo-text" style="display: none;">NOIRA</span>
+      </div>
+      <div class="footer-info">
+        <p>Графік роботи шоуруму: Пн–Нд, 11:00 – 20:00</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Кошик покупок">
+    <div class="cart-drawer-header">
+      <h3>ВАШ КОШИК</h3>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Закрити кошик">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Разом:</span>
+        <span id="cartTotalPrice">$0</span>
+      </div>
+      <button class="btn-dark cart-checkout-btn" id="checkoutBtn">Оформити замовлення</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="../js/script.js"></script>
+</body>
+</html>
