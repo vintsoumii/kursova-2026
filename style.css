@@ -1469,3 +1469,20 @@ body {
     pointer-events: none;
   }
 }
+
+@media (max-width: 768px) {
+  body.nav-open .header .logo,
+  .header.menu-open .logo {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+.cart-drawer.open {
+  display: flex;
+  flex-direction: column;
+  transform: translateX(0);
+  visibility: visible;
+  opacity: 1;
+}
