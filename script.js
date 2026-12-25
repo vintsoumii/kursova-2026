@@ -32,9 +32,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const mainNav = document.getElementById('mainNav');
   const navOverlay = document.getElementById('navOverlay');
   const navLinks = document.querySelectorAll('.nav-link');
+  const headerEl = document.querySelector('.header');
 
   function toggleBodyScroll(isLocked) {
     document.body.classList.toggle('no-scroll', isLocked);
+  }
+
+  function syncMenuLogoVisibility() {
+    const isMenuOpen = !!(mainNav && mainNav.classList.contains('open'));
+    document.body.classList.toggle('nav-open', isMenuOpen);
+    if (headerEl) {
+      headerEl.classList.toggle('menu-open', isMenuOpen);
+    }
   }
 
   function openMenu() {
@@ -43,6 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
     burgerBtn.setAttribute('aria-expanded', 'true');
     mainNav.classList.add('open');
     navOverlay.classList.add('open');
+    syncMenuLogoVisibility();
     toggleBodyScroll(true);
   }
 
@@ -52,6 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
     burgerBtn.setAttribute('aria-expanded', 'false');
     mainNav.classList.remove('open');
     navOverlay.classList.remove('open');
+    syncMenuLogoVisibility();
     if (!cartDrawer || !cartDrawer.classList.contains('open')) {
       toggleBodyScroll(false);
     }
@@ -197,14 +208,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function openCart() {
     closeMenu();
-    if (cartDrawer) cartDrawer.classList.add('open');
-    if (cartOverlay) cartOverlay.classList.add('open');
+    if (cartDrawer) {
+      cartDrawer.classList.add('open');
+      cartDrawer.style.transform = 'translateX(0)';
+    }
+    if (cartOverlay) {
+      cartOverlay.classList.add('open');
+    }
     toggleBodyScroll(true);
   }
 
   function closeCart() {
-    if (cartDrawer) cartDrawer.classList.remove('open');
-    if (cartOverlay) cartOverlay.classList.remove('open');
+    if (cartDrawer) {
+      cartDrawer.classList.remove('open');
+      cartDrawer.style.transform = '';
+    }
+    if (cartOverlay) {
+      cartOverlay.classList.remove('open');
+    }
     if (!mainNav || !mainNav.classList.contains('open')) {
       toggleBodyScroll(false);
     }
