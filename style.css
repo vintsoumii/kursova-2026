@@ -1407,3 +1407,65 @@ html, body {
     pointer-events: auto;
   }
 }
+
+/* Фікс мобільного меню та кошика NOIRA */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.cart-overlay,
+.nav-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: min(100vw, 400px);
+  height: 100dvh;
+  max-width: 100%;
+  z-index: 1100;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+}
+
+.cart-drawer.open,
+.cart-drawer.active {
+  transform: translateX(0);
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(85vw, 340px);
+    height: 100dvh;
+    z-index: 1090;
+    transform: translateX(100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.3s ease, visibility 0.3s ease;
+  }
+
+  .main-nav.open,
+  .main-nav.active {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  /* Ховаємо логотип NOIRA у шапці, коли відкрите мобільне меню */
+  body.nav-open .header .logo,
+  .header.menu-open .logo,
+  .main-nav.open ~ .header .logo {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
